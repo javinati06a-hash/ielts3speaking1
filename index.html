@@ -1,0 +1,1603 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mr. Rocha’s English Class: IELTS 3 Unit 1 Speaking</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Chart.js for Colorful Results Graphs -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            packers: {
+              green: '#203731',
+              greenLight: '#2c4c44',
+              greenDark: '#142420',
+              gold: '#FFB612',
+              goldDark: '#d99800',
+              goldLight: '#ffd166',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Poppins', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Shiny Blue Glowing Border for all inputs, textareas, selects, name, date */
+    .shiny-blue {
+      border: 2px solid #00a8ff !important;
+      box-shadow: 0 0 8px rgba(0, 168, 255, 0.65), inset 0 0 3px rgba(0, 168, 255, 0.3) !important;
+      transition: box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .shiny-blue:focus {
+      outline: none;
+      border-color: #38bdf8 !important;
+      box-shadow: 0 0 14px rgba(0, 168, 255, 0.9), inset 0 0 5px rgba(0, 168, 255, 0.45) !important;
+    }
+    .shiny-blue:disabled {
+      opacity: 0.85;
+      cursor: not-allowed;
+    }
+
+    /* 3D Raised Tactile Buttons */
+    .btn-3d {
+      position: relative;
+      font-weight: 700;
+      border-radius: 0.75rem;
+      transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.15s ease;
+      cursor: pointer;
+      user-select: none;
+    }
+    .btn-3d:active:not(:disabled) {
+      transform: translateY(4px);
+    }
+    .btn-3d:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .btn-gold {
+      background: linear-gradient(180deg, #ffca40 0%, #FFB612 100%);
+      color: #142420;
+      border: 2px solid #e09e00;
+      border-bottom: 5px solid #a87600;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.22);
+    }
+    .btn-gold:active:not(:disabled) {
+      border-bottom: 1px solid #a87600;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+    }
+
+    .btn-green {
+      background: linear-gradient(180deg, #2e5248 0%, #203731 100%);
+      color: #ffffff;
+      border: 2px solid #162823;
+      border-bottom: 5px solid #0e1a17;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.25);
+    }
+    .btn-green:active:not(:disabled) {
+      border-bottom: 1px solid #0e1a17;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+    }
+
+    .btn-blue {
+      background: linear-gradient(180deg, #29b6f6 0%, #0288d1 100%);
+      color: #ffffff;
+      border: 2px solid #0277bd;
+      border-bottom: 5px solid #01579b;
+      box-shadow: 0 5px 10px rgba(2,136,209,0.3);
+    }
+    .btn-blue:active:not(:disabled) {
+      border-bottom: 1px solid #01579b;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+    }
+
+    .btn-slate {
+      background: linear-gradient(180deg, #f1f5f9 0%, #cbd5e1 100%);
+      color: #1e293b;
+      border: 2px solid #94a3b8;
+      border-bottom: 5px solid #64748b;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    }
+    .dark .btn-slate {
+      background: linear-gradient(180deg, #475569 0%, #334155 100%);
+      color: #f8fafc;
+      border-color: #1e293b;
+      border-bottom: 5px solid #0f172a;
+    }
+    .btn-slate:active:not(:disabled) {
+      border-bottom: 1px solid #64748b;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.15);
+    }
+
+    /* Stress word toggle in Task 14 */
+    .stress-word {
+      display: inline-block;
+      padding: 2px 6px;
+      margin: 2px 2px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      border: 1px solid transparent;
+    }
+    .stress-word:hover {
+      background-color: rgba(255, 182, 18, 0.25);
+    }
+    .stress-word.stressed {
+      background-color: #FFB612;
+      color: #142420;
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      text-decoration-thickness: 3px;
+      border-color: #d99800;
+    }
+
+    /* Correct / Incorrect highlight classes */
+    .ans-correct {
+      background-color: rgba(34, 197, 94, 0.18) !important;
+      border-color: #16a34a !important;
+    }
+    .dark .ans-correct {
+      background-color: rgba(34, 197, 94, 0.25) !important;
+      border-color: #4ade80 !important;
+    }
+    .ans-incorrect {
+      background-color: rgba(239, 68, 68, 0.18) !important;
+      border-color: #dc2626 !important;
+    }
+    .dark .ans-incorrect {
+      background-color: rgba(239, 68, 68, 0.25) !important;
+      border-color: #f87171 !important;
+    }
+
+    /* Section visibility */
+    .worksheet-section {
+      display: none;
+      animation: fadeIn 0.25s ease-in-out;
+    }
+    .worksheet-section.active {
+      display: block;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Custom audio styling */
+    audio {
+      width: 100%;
+      border-radius: 10px;
+      outline: none;
+    }
+
+    /* Print Styles - Start cleanly at top of page */
+    @media print {
+      @page { margin: 12mm; }
+      body {
+        background: #ffffff !important;
+        color: #111827 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      header, .no-print, #nav-footer, #progress-wrapper, .section-nav-buttons {
+        display: none !important;
+      }
+      .worksheet-section {
+        display: none !important;
+      }
+      #section-results {
+        display: block !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        box-shadow: none !important;
+        border: none !important;
+      }
+      .print-card {
+        break-inside: avoid;
+        box-shadow: none !important;
+        border: 1px solid #cbd5e1 !important;
+        background: #ffffff !important;
+        color: #111827 !important;
+      }
+      .dark body, .dark .print-card, .dark .text-white, .dark .text-slate-100, .dark .text-slate-200 {
+        color: #111827 !important;
+        background: #ffffff !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-900 dark:bg-[#0f1c19] dark:text-slate-100 min-h-screen transition-colors duration-200">
+
+  <!-- TOP STICKY HEADER -->
+  <header class="sticky top-0 z-40 bg-packers-green text-white shadow-lg border-b-4 border-packers-gold">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-packers-gold text-packers-greenDark font-display font-extrabold text-xl flex items-center justify-center shadow-md border-2 border-white">
+          G
+        </div>
+        <div>
+          <h1 class="font-display font-extrabold text-base sm:text-lg leading-tight text-white">
+            Mr. Rocha’s English Class
+          </h1>
+          <p class="text-xs sm:text-sm font-semibold text-packers-gold tracking-wide">
+            IELTS 3 • Unit 1 Speaking
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Dark / Light Mode Toggle -->
+        <button id="theme-toggle" type="button" class="btn-3d btn-slate px-3 py-2 text-xs sm:text-sm flex items-center gap-1.5" aria-label="Toggle Dark and Light Mode">
+          <span id="theme-icon">🌙</span>
+          <span id="theme-text" class="hidden sm:inline">Dark Mode</span>
+        </button>
+
+        <!-- Submit Worksheet (Always Accessible) -->
+        <button id="header-submit-btn" type="button" onclick="openResults()" class="btn-3d btn-gold px-3 sm:px-4 py-2 text-xs sm:text-sm flex items-center gap-1.5">
+          <span>🏆</span>
+          <span>Submit Worksheet</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Progress Bar -->
+    <div id="progress-wrapper" class="bg-packers-greenDark px-4 py-2 border-t border-packers-greenLight">
+      <div class="max-w-5xl mx-auto flex items-center gap-3">
+        <span id="progress-label" class="text-xs font-bold text-packers-gold whitespace-nowrap">Intro (0%)</span>
+        <div class="flex-1 bg-slate-700/80 rounded-full h-3 overflow-hidden border border-packers-gold/40">
+          <div id="progress-bar" class="h-full bg-gradient-to-r from-packers-gold via-yellow-300 to-emerald-400 transition-all duration-300 rounded-full" style="width: 5%;"></div>
+        </div>
+        <select id="quick-jump" onchange="goToSection(parseInt(this.value))" class="text-xs font-semibold bg-packers-green text-white border border-packers-gold rounded-md px-2 py-1 focus:outline-none">
+          <option value="0">Introduction</option>
+          <option value="1">Task 1 (Quiz)</option>
+          <option value="2">Task 2 (Discuss)</option>
+          <option value="3">Task 3 (Part 1 Filter)</option>
+          <option value="4">Task 4 (Audio 1)</option>
+          <option value="5">Task 5 (Task Cards)</option>
+          <option value="6">Task 6 (Audio 2)</option>
+          <option value="7">Task 7 (Audio 3 Match)</option>
+          <option value="8">Task 8 (Functions)</option>
+          <option value="9">Task 9 (Criteria)</option>
+          <option value="10">Task 10 (Audio 3)</option>
+          <option value="11">Task 11 (GRA Analysis)</option>
+          <option value="12">Task 12 (Conditionals)</option>
+          <option value="13">Task 13 (Meaning)</option>
+          <option value="14">Task 14 (Stress)</option>
+          <option value="15">Task 15 (Practice)</option>
+          <option value="16">Task 16 (Part 1)</option>
+          <option value="17">Task 17 (Part 2)</option>
+          <option value="18">Task 18 (Part 3)</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="max-w-5xl mx-auto px-4 py-6 sm:py-8">
+
+    <!-- SECTION 0: INTRODUCTION -->
+    <section id="section-0" class="worksheet-section active">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <div class="inline-block bg-packers-green text-packers-gold font-display font-bold text-xs uppercase tracking-wider px-3 py-1 rounded-full mb-3">
+          Welcome • Student Unit Guide
+        </div>
+        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-packers-green dark:text-packers-gold mb-2">
+          Mr. Rocha’s English Class: IELTS 3 Unit 1 Speaking
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mb-6">
+          Enter your name and today’s date below before starting the unit activities. You can submit and check your results at any time.
+        </p>
+
+        <!-- Student Name & Date Calendar -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+          <div>
+            <label for="student-name" class="block font-bold text-sm text-packers-green dark:text-packers-gold mb-1.5">
+              Student Name
+            </label>
+            <input type="text" id="student-name" placeholder="Type your full name..." class="w-full rounded-xl px-4 py-3 text-base font-medium bg-white dark:bg-[#0f1c19] text-slate-900 dark:text-white shiny-blue" />
+          </div>
+          <div>
+            <label for="student-date" class="block font-bold text-sm text-packers-green dark:text-packers-gold mb-1.5">
+              Date (Select from calendar)
+            </label>
+            <input type="date" id="student-date" class="w-full rounded-xl px-4 py-3 text-base font-medium bg-white dark:bg-[#0f1c19] text-slate-900 dark:text-white shiny-blue" />
+          </div>
+        </div>
+
+        <!-- IMAGE 1 (ONLY shown in Introduction) -->
+        <div class="mb-6 bg-slate-50 dark:bg-[#0f1c19] rounded-xl p-3 border-2 border-dashed border-packers-green/30 dark:border-packers-gold/30 flex flex-col items-center justify-center">
+          <img
+            src="Image1.jpg"
+            alt="IELTS Speaking Unit 1 Introduction Banner"
+            style="max-width:100%; height:auto; object-fit:contain;"
+            class="rounded-lg shadow-sm"
+            onerror="this.onerror=null; this.src='https://placehold.co/900x360/203731/FFB612?text=Image1+(place+Image1.jpg+in+same+folder)';"
+          />
+        </div>
+
+        <!-- Learning Objectives -->
+        <div class="bg-packers-green/5 dark:bg-packers-greenLight/40 rounded-xl p-5 border-l-4 border-packers-gold">
+          <h3 class="font-display font-bold text-lg text-packers-green dark:text-packers-gold mb-3">
+            In this unit you will learn how to:
+          </h3>
+          <ul class="space-y-2 text-sm sm:text-base font-medium text-slate-800 dark:text-slate-100">
+            <li class="flex items-start gap-2.5">
+              <span class="text-packers-gold font-extrabold text-lg leading-none mt-0.5">•</span>
+              <span>Review all three parts of the Speaking test</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-packers-gold font-extrabold text-lg leading-none mt-0.5">•</span>
+              <span>Analyse good and bad answers to parts of the test</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-packers-gold font-extrabold text-lg leading-none mt-0.5">•</span>
+              <span>Correctly use future time conditionals in the Speaking test</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASK 1: Multiple Choice Quiz (8 items, auto-graded) -->
+    <section id="section-1" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <span class="bg-packers-green text-packers-gold font-display font-bold text-xs uppercase px-3 py-1 rounded-full">Task 1 • Auto-Graded Quiz</span>
+          <span id="score-badge-t1" class="text-sm font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-800 dark:text-slate-200">Not Checked</span>
+        </div>
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-packers-green dark:text-packers-gold mb-2">
+          IELTS Speaking Test Quiz
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mb-6">
+          Complete this IELTS Speaking test quiz. Then compare your answers with a partner.
+        </p>
+
+        <div id="task1-questions" class="space-y-4"></div>
+
+        <div class="mt-6 flex flex-wrap items-center gap-4">
+          <button id="check-t1-btn" type="button" onclick="checkTask1()" class="btn-3d btn-blue px-6 py-3 text-sm sm:text-base">
+            ✅ Check Answers
+          </button>
+          <span id="feedback-t1" class="font-bold text-sm sm:text-base"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASK 2: Discussion / Notes -->
+    <section id="section-2" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <span class="inline-block bg-packers-green text-packers-gold font-display font-bold text-xs uppercase px-3 py-1 rounded-full mb-3">Task 2 • Speaking & Discussion</span>
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-packers-green dark:text-packers-gold mb-2">
+          Partner Discussion
+        </h2>
+        <p class="text-slate-700 dark:text-slate-200 text-base mb-5">
+          Discuss with a partner what you find easy/difficult about each part of the Speaking test and why.
+        </p>
+        <label for="notes-t2" class="block font-bold text-sm text-packers-green dark:text-packers-gold mb-2">
+          Your Notes (Optional):
+        </label>
+        <textarea id="notes-t2" rows="5" placeholder="Write down your thoughts on Part 1, Part 2, and Part 3..." class="w-full rounded-xl p-4 bg-white dark:bg-[#0f1c19] text-slate-900 dark:text-white shiny-blue"></textarea>
+      </div>
+    </section>
+
+    <!-- TASK 3: Checkboxes (auto-graded) -->
+    <section id="section-3" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <span class="bg-packers-green text-packers-gold font-display font-bold text-xs uppercase px-3 py-1 rounded-full">Task 3 • Auto-Graded</span>
+          <span id="score-badge-t3" class="text-sm font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-800 dark:text-slate-200">Not Checked</span>
+        </div>
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-packers-green dark:text-packers-gold mb-2">
+          Identifying Part 1 Questions
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mb-5">
+          Read the questions. Which ones would probably <strong>NOT</strong> be asked in Part 1 of the Speaking test? <em>(Select all that apply)</em>
+        </p>
+
+        <div id="task3-options" class="grid grid-cols-1 gap-3"></div>
+
+        <div class="mt-6 flex flex-wrap items-center gap-4">
+          <button id="check-t3-btn" type="button" onclick="checkTask3()" class="btn-3d btn-blue px-6 py-3 text-sm sm:text-base">
+            ✅ Check Answers
+          </button>
+          <span id="feedback-t3" class="font-bold text-sm sm:text-base"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASK 4: Listening + Notes (Audio1) -->
+    <section id="section-4" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <span class="inline-block bg-packers-green text-packers-gold font-display font-bold text-xs uppercase px-3 py-1 rounded-full mb-3">Task 4 • Listening</span>
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-packers-green dark:text-packers-gold mb-2">
+          Analysing Candidate Mistakes
+        </h2>
+        <p class="text-slate-700 dark:text-slate-200 text-sm sm:text-base mb-4">
+          Listen to three candidates answering three of the questions in exercise 3. For each question, what does the candidate do wrong?
+        </p>
+        <div class="bg-slate-100 dark:bg-[#0f1c19] p-4 rounded-xl border border-packers-gold/50 mb-5">
+          <p class="text-xs font-bold uppercase text-packers-green dark:text-packers-gold mb-2">🎧 Audio 1 (Audio1.mp3)</p>
+          <audio controls src="Audio1.mp3">Your browser does not support the audio element.</audio>
+        </div>
+        <div class="space-y-4">
+          <div>
+            <label for="notes-t4-1" class="block font-bold text-sm text-packers-green dark:text-packers-gold mb-1">Candidate 1:</label>
+            <textarea id="notes-t4-1" rows="2" placeholder="What did Candidate 1 do wrong?" class="w-full rounded-xl p-3 bg-white dark:bg-[#0f1c19] text-slate-900 dark:text-white shiny-blue"></textarea>
+          </div>
+          <div>
+            <label for="notes-t4-2" class="block font-bold text-sm text-packers-green dark:text-packers-gold mb-1">Candidate 2:</label>
+            <textarea id="notes-t4-2" rows="2" placeholder="What did Candidate 2 do wrong?" class="w-full rounded-xl p-3 bg-white dark:bg-[#0f1c19] text-slate-900 dark:text-white shiny-blue"></textarea>
+          </div>
+          <div>
+            <label for="notes-t4-3" class="block font-bold text-sm text-packers-green dark:text-packers-gold mb-1">Candidate 3:</label>
+            <textarea id="notes-t4-3" rows="2" placeholder="What did Candidate 3 do wrong?" class="w-full rounded-xl p-3 bg-white dark:bg-[#0f1c19] text-slate-900 dark:text-white shiny-blue"></textarea>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASK 5: Select One Task Card (Image2, Image3, Image4 - auto-graded) -->
+    <section id="section-5" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <span class="bg-packers-green text-packers-gold font-display font-bold text-xs uppercase px-3 py-1 rounded-full">Task 5 • Auto-Graded</span>
+          <span id="score-badge-t5" class="text-sm font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-800 dark:text-slate-200">Not Checked</span>
+        </div>
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-packers-green dark:text-packers-gold mb-2">
+          IELTS Part 2 Task Cards
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mb-5">
+          Which Part 2 task card is an accurate example of what you would be given in the IELTS test?
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <!-- Card A -->
+          <label id="card-wrap-A" class="cursor-pointer rounded-xl p-3 bg-slate-50 dark:bg-[#0f1c19] shiny-blue flex flex-col items-center gap-3">
+            <div class="flex items-center gap-2 font-display font-bold text-packers-green dark:text-packers-gold">
+              <input type="radio" name="task5" value="A" class="w-5 h-5 accent-packers-green" />
+              <span>Task Card A</span>
+            </div>
+            <img src="Image2.jpg" alt="Task Card A" style="max-width:100%; height:auto; object-fit:contain;" class="rounded-lg"
+              onerror="this.onerror=null; this.src='https://placehold.co/400x500/203731/FFB612?text=Task+Card+A+(Image2.jpg)';" />
+          </label>
+          <!-- Card B -->
+          <label id="card-wrap-B" class="cursor-pointer rounded-xl p-3 bg-slate-50 dark:bg-[#0f1c19] shiny-blue flex flex-col items-center gap-3">
+            <div class="flex items-center gap-2 font-display font-bold text-packers-green dark:text-packers-gold">
+              <input type="radio" name="task5" value="B" class="w-5 h-5 accent-packers-green" />
+              <span>Task Card B</span>
+            </div>
+            <img src="Image3.jpg" alt="Task Card B" style="max-width:100%; height:auto; object-fit:contain;" class="rounded-lg"
+              onerror="this.onerror=null; this.src='https://placehold.co/400x500/203731/FFB612?text=Task+Card+B+(Image3.jpg)';" />
+          </label>
+          <!-- Card C -->
+          <label id="card-wrap-C" class="cursor-pointer rounded-xl p-3 bg-slate-50 dark:bg-[#0f1c19] shiny-blue flex flex-col items-center gap-3">
+            <div class="flex items-center gap-2 font-display font-bold text-packers-green dark:text-packers-gold">
+              <input type="radio" name="task5" value="C" class="w-5 h-5 accent-packers-green" />
+              <span>Task Card C</span>
+            </div>
+            <img src="Image4.jpg" alt="Task Card C" style="max-width:100%; height:auto; object-fit:contain;" class="rounded-lg"
+              onerror="this.onerror=null; this.src='https://placehold.co/400x500/203731/FFB612?text=Task+Card+C+(Image4.jpg)';" />
+          </label>
+        </div>
+
+        <div class="mt-6 flex flex-wrap items-center gap-4">
+          <button id="check-t5-btn" type="button" onclick="checkTask5()" class="btn-3d btn-blue px-6 py-3 text-sm sm:text-base">
+            ✅ Check Answers
+          </button>
+          <span id="feedback-t5" class="font-bold text-sm sm:text-base"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASK 6: Listening + Notes (Audio2) -->
+    <section id="section-6" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <span class="inline-block bg-packers-green text-packers-gold font-display font-bold text-xs uppercase px-3 py-1 rounded-full mb-3">Task 6 • Listening</span>
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-packers-green dark:text-packers-gold mb-2">
+          Part 2 Prompt Coverage
+        </h2>
+        <p class="text-slate-700 dark:text-slate-200 text-sm sm:text-base mb-4">
+          Listen to an answer to the task card in exercise 5. Does the candidate cover all the prompts in equal detail? What effect would this have on his score?
+        </p>
+        <div class="bg-slate-100 dark:bg-[#0f1c19] p-4 rounded-xl border border-packers-gold/50 mb-5">
+          <p class="text-xs font-bold uppercase text-packers-green dark:text-packers-gold mb-2">🎧 Audio 2 (Audio2.mp3)</p>
+          <audio controls src="Audio2.mp3">Your browser does not support the audio element.</audio>
+        </div>
+        <label for="notes-t6" class="block font-bold text-sm text-packers-green dark:text-packers-gold mb-1">Your Analysis:</label>
+        <textarea id="notes-t6" rows="4" placeholder="Write your answer here..." class="w-full rounded-xl p-4 bg-white dark:bg-[#0f1c19] text-slate-900 dark:text-white shiny-blue"></textarea>
+      </div>
+    </section>
+
+    <!-- TASK 7: Listening Match (Audio3 - auto-graded) -->
+    <section id="section-7" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <span class="bg-packers-green text-packers-gold font-display font-bold text-xs uppercase px-3 py-1 rounded-full">Task 7 • Auto-Graded</span>
+          <span id="score-badge-t7" class="text-sm font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-800 dark:text-slate-200">Not Checked</span>
+        </div>
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-packers-green dark:text-packers-gold mb-2">
+          Matching Part 3 Answers to Questions
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mb-4">
+          Listen to a candidate giving good answers to Part 3 questions. For each answer (1–5), choose the corresponding question (A–E).
+        </p>
+        <div class="bg-slate-100 dark:bg-[#0f1c19] p-4 rounded-xl border border-packers-gold/50 mb-5">
+          <p class="text-xs font-bold uppercase text-packers-green dark:text-packers-gold mb-2">🎧 Audio 3 (Audio3.mp3)</p>
+          <audio controls src="Audio3.mp3">Your browser does not support the audio element.</audio>
+        </div>
+
+        <div class="bg-packers-green/5 dark:bg-packers-greenLight/30 rounded-xl p-4 mb-5 space-y-2 text-sm sm:text-base border-l-4 border-packers-gold">
+          <p><strong>A:</strong> If private cars were completely banned from the most overcrowded cities, what might happen?</p>
+          <p><strong>B:</strong> How was family life different before transport links connected most towns and cities?</p>
+          <p><strong>C:</strong> Which is preferable, living on the top floor of a studio apartment block in a city, or in a beautiful house in the middle of the countryside?</p>
+          <p><strong>D:</strong> Why do people decide to move from the city to the countryside?</p>
+          <p><strong>E:</strong> How might overpopulation affect city life in the future?</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-5 gap-3" id="task7-inputs"></div>
+
+        <div class="mt-6 flex flex-wrap items-center gap-4">
+          <button id="check-t7-btn" type="button" onclick="checkTask7()" class="btn-3d btn-blue px-6 py-3 text-sm sm:text-base">
+            ✅ Check Answers
+          </button>
+          <span id="feedback-t7" class="font-bold text-sm sm:text-base"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASK 8: Reading Script + Function Match (auto-graded) -->
+    <section id="section-8" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <span class="bg-packers-green text-packers-gold font-display font-bold text-xs uppercase px-3 py-1 rounded-full">Task 8 • Auto-Graded</span>
+          <span id="score-badge-t8" class="text-sm font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-800 dark:text-slate-200">Not Checked</span>
+        </div>
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-packers-green dark:text-packers-gold mb-2">
+          Question Functions
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mb-4">
+          Read questions A–E again and read the script below. What was each question asking the candidate to do? Choose from the list of functions:
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 mb-5 text-sm font-semibold">
+          <div class="p-2 rounded-lg bg-packers-gold/20 text-slate-900 dark:text-packers-goldLight">i. Make a prediction</div>
+          <div class="p-2 rounded-lg bg-packers-gold/20 text-slate-900 dark:text-packers-goldLight">ii. Compare and contrast</div>
+          <div class="p-2 rounded-lg bg-packers-gold/20 text-slate-900 dark:text-packers-goldLight">iii. Consider a hypothetical situation</div>
+          <div class="p-2 rounded-lg bg-packers-gold/20 text-slate-900 dark:text-packers-goldLight">iv. Suggest cause and effect</div>
+          <div class="p-2 rounded-lg bg-packers-gold/20 text-slate-900 dark:text-packers-goldLight">v. Analyse past and present</div>
+        </div>
+
+        <div class="bg-slate-50 dark:bg-[#0f1c19] p-4 rounded-xl border border-slate-300 dark:border-slate-700 max-h-72 overflow-y-auto text-sm leading-relaxed space-y-3 mb-6">
+          <p><strong>(Answer 1)</strong> For a number of reasons. Often, I think, because they are exhausted; capital cities in particular can be very demanding places to live – the noise, the traffic, the cost of living – and people often grow tired of all that. It’s just too over the top for some. They start to feel drawn to the peace and quiet that rural life might be able to give them. Generally speaking, though, I do think that it is the case that younger people – people like me – are more drawn to that vibrant, city lifestyle. As soon as you get older and have a family, you start thinking it’s time to move.</p>
+          <p><strong>(Answer 2)</strong> Well, one possibility that I can foresee is that buildings will keep getting taller and taller. This has been going on for some time, all over the world, and so many people now are moving to the city. Unless this changes, we are going to need more and more homes for everyone. We might even see a 500-storey skyscraper one day. That might sound ridiculous now, but cities are likely to keep expanding at the rate they are currently, so there will be no other option that I can think of.</p>
+          <p><strong>(Answer 3)</strong> Oh, I think that would be a bit of a disaster, to be honest. Insisting that everyone uses public transport could create more problems than currently exist. Fine, if you were just visiting the city it probably wouldn’t bother you too much, but if you were a resident there… then again, the streets would be safer for pedestrians. And it might do something about the levels of pollution. I do think it is bound to happen, to be honest. So, as long as people are happy to use buses and bikes instead of their cars, life will continue as normal.</p>
+          <p><strong>(Answer 4)</strong> I can understand why people want a huge, old-fashioned house. In a similar way to living in the middle of the bright lights of the big city, there is something quite romantic about it. Having said that, I do think it does depend on your age. Most people of my age, for example, prefer the idea of coming home to a smart, modern apartment every day, high up in the sky, overlooking the city, well – it just sounds amazing. Providing I make enough money, I’ll definitely be on a top floor myself one day.</p>
+          <p><strong>(Answer 5)</strong> Well, in the old days, your whole life was in one place. You married someone from the same town, you had a job in the same village, and your family stayed around you. In some places, life is still like that – people only need to go next door or downstairs to see their parents, for example – but after people were given the opportunity to move around from one town to another, on trains or even aeroplanes, the traditional family unit started to change, I think, and people are now much more spread out. Not just nationally, but internationally. By the time I’m a grandparent, I think it will be even more different.</p>
+        </div>
+
+        <div id="task8-inputs" class="space-y-3"></div>
+
+        <div class="mt-6 flex flex-wrap items-center gap-4">
+          <button id="check-t8-btn" type="button" onclick="checkTask8()" class="btn-3d btn-blue px-6 py-3 text-sm sm:text-base">
+            ✅ Check Answers
+          </button>
+          <span id="feedback-t8" class="font-bold text-sm sm:text-base"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASK 9: Marking Criteria Match (auto-graded) -->
+    <section id="section-9" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <span class="bg-packers-green text-packers-gold font-display font-bold text-xs uppercase px-3 py-1 rounded-full">Task 9 • Auto-Graded</span>
+          <span id="score-badge-t9" class="text-sm font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-800 dark:text-slate-200">Not Checked</span>
+        </div>
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-packers-green dark:text-packers-gold mb-2">
+          IELTS Marking Criteria
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mb-5">
+          Read these comments on the candidate's performance. Choose the correct marking criteria: <strong>FC</strong> (Fluency & Coherence), <strong>LR</strong> (Lexical Resource), <strong>GRA</strong> (Grammatical Range & Accuracy), or <strong>P</strong> (Pronunciation).
+        </p>
+
+        <div id="task9-inputs" class="space-y-3"></div>
+
+        <div class="mt-6 flex flex-wrap items-center gap-4">
+          <button id="check-t9-btn" type="button" onclick="checkTask9()" class="btn-3d btn-blue px-6 py-3 text-sm sm:text-base">
+            ✅ Check Answers
+          </button>
+          <span id="feedback-t9" class="font-bold text-sm sm:text-base"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASK 10: Listening Review (Audio3) -->
+    <section id="section-10" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <span class="inline-block bg-packers-green text-packers-gold font-display font-bold text-xs uppercase px-3 py-1 rounded-full mb-3">Task 10 • Listening Review</span>
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-packers-green dark:text-packers-gold mb-2">
+          Notice the Candidate’s Skills
+        </h2>
+        <p class="text-slate-700 dark:text-slate-200 text-base mb-5">
+          Listen again to the candidate and notice how she does the things listed in Task 9 (fluency, varied vocabulary, advanced grammar, and stress/intonation).
+        </p>
+        <div class="bg-slate-100 dark:bg-[#0f1c19] p-4 rounded-xl border border-packers-gold/50">
+          <p class="text-xs font-bold uppercase text-packers-green dark:text-packers-gold mb-2">🎧 Audio 3 (Audio3.mp3)</p>
+          <audio controls src="Audio3.mp3">Your browser does not support the audio element.</audio>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASK 11: GRA Grammar Analysis (Open-ended) -->
+    <section id="section-11" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <span class="inline-block bg-packers-green text-packers-gold font-display font-bold text-xs uppercase px-3 py-1 rounded-full mb-3">Task 11 • Grammar Analysis</span>
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-packers-green dark:text-packers-gold mb-2">
+          Spot the Grammar Mistake
+        </h2>
+        <p class="text-slate-700 dark:text-slate-200 text-sm sm:text-base mb-4">
+          In the Part 1 section earlier, the candidate gave a weak answer which would not score highly for GRA. It included the sentence below. Why is this incorrect?
+        </p>
+        <div class="p-4 rounded-xl bg-red-500/10 border-l-4 border-red-500 font-bold text-lg text-red-700 dark:text-red-300 mb-5">
+          “As soon as we will finish class, we will go.”
+        </div>
+        <label for="notes-t11" class="block font-bold text-sm text-packers-green dark:text-packers-gold mb-2">Your Explanation:</label>
+        <textarea id="notes-t11" rows="4" placeholder="Explain why this sentence is grammatically incorrect..." class="w-full rounded-xl p-4 bg-white dark:bg-[#0f1c19] text-slate-900 dark:text-white shiny-blue"></textarea>
+      </div>
+    </section>
+
+    <!-- TASK 12: Future Time Conditionals Fill-in-the-blank (auto-graded) -->
+    <section id="section-12" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <span class="bg-packers-green text-packers-gold font-display font-bold text-xs uppercase px-3 py-1 rounded-full">Task 12 • Auto-Graded</span>
+          <span id="score-badge-t12" class="text-sm font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-800 dark:text-slate-200">Not Checked</span>
+        </div>
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-packers-green dark:text-packers-gold mb-2">
+          Future Time Conditionals
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mb-4">
+          Complete the sentences with the correct future time phrases from the word bank. Then listen and check.
+        </p>
+        <div class="flex flex-wrap gap-2 mb-5">
+          <span class="px-3 py-1 rounded-lg bg-packers-gold/25 font-bold text-sm">As long as</span>
+          <span class="px-3 py-1 rounded-lg bg-packers-gold/25 font-bold text-sm">As soon as</span>
+          <span class="px-3 py-1 rounded-lg bg-packers-gold/25 font-bold text-sm">By the time</span>
+          <span class="px-3 py-1 rounded-lg bg-packers-gold/25 font-bold text-sm">Providing that</span>
+          <span class="px-3 py-1 rounded-lg bg-packers-gold/25 font-bold text-sm">Unless</span>
+        </div>
+        <div class="bg-slate-100 dark:bg-[#0f1c19] p-4 rounded-xl border border-packers-gold/50 mb-5">
+          <p class="text-xs font-bold uppercase text-packers-green dark:text-packers-gold mb-2">🎧 Audio 4 (Audio4.mp3)</p>
+          <audio controls src="Audio4.mp3">Your browser does not support the audio element.</audio>
+        </div>
+
+        <div id="task12-inputs" class="space-y-4"></div>
+
+        <div class="mt-6 flex flex-wrap items-center gap-4">
+          <button id="check-t12-btn" type="button" onclick="checkTask12()" class="btn-3d btn-blue px-6 py-3 text-sm sm:text-base">
+            ✅ Check Answers
+          </button>
+          <span id="feedback-t12" class="font-bold text-sm sm:text-base"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASK 13: Open-ended Meaning Questions -->
+    <section id="section-13" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <span class="inline-block bg-packers-green text-packers-gold font-display font-bold text-xs uppercase px-3 py-1 rounded-full mb-3">Task 13 • Grammar & Meaning</span>
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-packers-green dark:text-packers-gold mb-2">
+          Exploring Conditional Meanings
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mb-5">
+          Look at exercise 12 again and answer the questions below.
+        </p>
+        <div class="space-y-4">
+          <div>
+            <label for="notes-t13-1" class="block font-bold text-sm mb-1.5">1. What happens to the meaning of sentence E if you use <em>Once</em>?</label>
+            <textarea id="notes-t13-1" rows="2" placeholder="Write your answer..." class="w-full rounded-xl p-3 bg-white dark:bg-[#0f1c19] text-slate-900 dark:text-white shiny-blue"></textarea>
+          </div>
+          <div>
+            <label for="notes-t13-2" class="block font-bold text-sm mb-1.5">2. What happens to the meaning of sentences A and C if you use <em>When</em>?</label>
+            <textarea id="notes-t13-2" rows="2" placeholder="Write your answer..." class="w-full rounded-xl p-3 bg-white dark:bg-[#0f1c19] text-slate-900 dark:text-white shiny-blue"></textarea>
+          </div>
+          <div>
+            <label for="notes-t13-3" class="block font-bold text-sm mb-1.5">3. In which sentence is the grammar different from the others? Why does the speaker decide to use this structure here?</label>
+            <textarea id="notes-t13-3" rows="2" placeholder="Write your answer..." class="w-full rounded-xl p-3 bg-white dark:bg-[#0f1c19] text-slate-900 dark:text-white shiny-blue"></textarea>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASK 14: Pronunciation & Stress (Interactive Word Click) -->
+    <section id="section-14" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <span class="inline-block bg-packers-green text-packers-gold font-display font-bold text-xs uppercase px-3 py-1 rounded-full mb-3">Task 14 • Pronunciation Stress</span>
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-packers-green dark:text-packers-gold mb-2">
+          Sentence Stress
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mb-4">
+          Listen again and click the words you hear stressed in sentences B–E to highlight and underline them.
+        </p>
+        <div class="bg-slate-100 dark:bg-[#0f1c19] p-4 rounded-xl border border-packers-gold/50 mb-5">
+          <p class="text-xs font-bold uppercase text-packers-green dark:text-packers-gold mb-2">🎧 Audio 4 (Audio4.mp3)</p>
+          <audio controls src="Audio4.mp3">Your browser does not support the audio element.</audio>
+        </div>
+        <div class="mb-4 p-3 rounded-xl bg-packers-gold/15 border border-packers-gold text-sm sm:text-base">
+          <strong class="text-packers-green dark:text-packers-gold">Example A:</strong>
+          As <span class="underline decoration-2 font-extrabold">long</span> as people are <span class="underline decoration-2 font-extrabold">hap</span>py to use <span class="underline decoration-2 font-extrabold">bus</span>es and <span class="underline decoration-2 font-extrabold">bikes</span> instead of their <span class="underline decoration-2 font-extrabold">cars</span>, life will continue as <span class="underline decoration-2 font-extrabold">nor</span>mal.
+        </div>
+        <div id="task14-sentences" class="space-y-4"></div>
+      </div>
+    </section>
+
+    <!-- TASK 15: Listening & Speaking Practice -->
+    <section id="section-15" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <span class="inline-block bg-packers-green text-packers-gold font-display font-bold text-xs uppercase px-3 py-1 rounded-full mb-3">Task 15 • Speaking Drill</span>
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-packers-green dark:text-packers-gold mb-2">
+          Listen and Practise
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mb-4">
+          Listen again and practise saying each sentence aloud with the correct pronunciation. Check off each sentence once practised.
+        </p>
+        <div class="bg-slate-100 dark:bg-[#0f1c19] p-4 rounded-xl border border-packers-gold/50 mb-5">
+          <p class="text-xs font-bold uppercase text-packers-green dark:text-packers-gold mb-2">🎧 Audio 4 (Audio4.mp3)</p>
+          <audio controls src="Audio4.mp3">Your browser does not support the audio element.</audio>
+        </div>
+        <div class="space-y-3">
+          <label class="flex items-start gap-3 p-3 rounded-xl bg-slate-50 dark:bg-[#0f1c19] border border-slate-200 dark:border-slate-700 cursor-pointer">
+            <input type="checkbox" class="mt-1 w-5 h-5 accent-packers-green" />
+            <span><strong>A.</strong> As long as people are happy to use buses and bikes instead of their cars, life will continue as normal.</span>
+          </label>
+          <label class="flex items-start gap-3 p-3 rounded-xl bg-slate-50 dark:bg-[#0f1c19] border border-slate-200 dark:border-slate-700 cursor-pointer">
+            <input type="checkbox" class="mt-1 w-5 h-5 accent-packers-green" />
+            <span><strong>B.</strong> By the time I'm a grandparent, I think it will be even more different.</span>
+          </label>
+          <label class="flex items-start gap-3 p-3 rounded-xl bg-slate-50 dark:bg-[#0f1c19] border border-slate-200 dark:border-slate-700 cursor-pointer">
+            <input type="checkbox" class="mt-1 w-5 h-5 accent-packers-green" />
+            <span><strong>C.</strong> Providing that I make enough money, I'll definitely be on a top floor myself one day.</span>
+          </label>
+          <label class="flex items-start gap-3 p-3 rounded-xl bg-slate-50 dark:bg-[#0f1c19] border border-slate-200 dark:border-slate-700 cursor-pointer">
+            <input type="checkbox" class="mt-1 w-5 h-5 accent-packers-green" />
+            <span><strong>D.</strong> As soon as you get older and have a family, you start thinking it's time to move.</span>
+          </label>
+          <label class="flex items-start gap-3 p-3 rounded-xl bg-slate-50 dark:bg-[#0f1c19] border border-slate-200 dark:border-slate-700 cursor-pointer">
+            <input type="checkbox" class="mt-1 w-5 h-5 accent-packers-green" />
+            <span><strong>E.</strong> Unless this changes, we're going to need more and more homes for everyone.</span>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASK 16: Part 1 Speaking Practice -->
+    <section id="section-16" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <span class="inline-block bg-packers-green text-packers-gold font-display font-bold text-xs uppercase px-3 py-1 rounded-full mb-3">Task 16 • Part 1 Practice</span>
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-packers-green dark:text-packers-gold mb-2">
+          Speaking Part 1 Questions
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mb-4">
+          Think about how you would answer these Part 1 questions. Then ask and answer them with a partner.
+        </p>
+        <ul class="list-disc pl-6 space-y-2 mb-5 font-medium">
+          <li>In your city, what do you usually do at the weekend?</li>
+          <li>When you were last in the countryside, who did you go with? Why?</li>
+          <li>In the town or city you live in now, what are your favourite pastimes?</li>
+        </ul>
+        <label for="notes-t16" class="block font-bold text-sm text-packers-green dark:text-packers-gold mb-2">Optional Notes:</label>
+        <textarea id="notes-t16" rows="4" placeholder="Jot down key vocabulary or ideas..." class="w-full rounded-xl p-4 bg-white dark:bg-[#0f1c19] text-slate-900 dark:text-white shiny-blue"></textarea>
+      </div>
+    </section>
+
+    <!-- TASK 17: Part 2 Long Turn + 1-Minute Timer -->
+    <section id="section-17" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <span class="inline-block bg-packers-green text-packers-gold font-display font-bold text-xs uppercase px-3 py-1 rounded-full mb-3">Task 17 • Part 2 Long Turn</span>
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-packers-green dark:text-packers-gold mb-2">
+          Task 2 Cue Card & 1-Minute Prep
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mb-5">
+          Read the Task 2 card. Then practise making notes for one minute, and deliver your long turn to a partner.
+        </p>
+
+        <div class="bg-packers-green text-white rounded-2xl p-6 border-4 border-packers-gold shadow-lg mb-5">
+          <p class="text-packers-gold text-xs font-bold uppercase tracking-wider mb-1">IELTS Speaking Part 2</p>
+          <h3 class="font-display font-extrabold text-xl mb-3">Describe a city where you have lived in the past.</h3>
+          <p class="font-semibold mb-2">You should say:</p>
+          <ul class="list-disc pl-6 space-y-1 text-slate-100">
+            <li>where the city was</li>
+            <li>why you were living there</li>
+            <li>how long you lived there for and explain what you liked and disliked about living there.</li>
+          </ul>
+        </div>
+
+        <!-- Built-in 1-Minute Countdown Timer -->
+        <div class="flex flex-wrap items-center gap-4 mb-5 p-4 rounded-xl bg-slate-100 dark:bg-[#0f1c19] border border-packers-gold/50">
+          <div class="text-3xl font-display font-extrabold text-packers-green dark:text-packers-gold min-w-[90px]" id="prep-timer">01:00</div>
+          <button type="button" onclick="startPrepTimer()" class="btn-3d btn-gold px-5 py-2.5 text-sm">⏱ Start 1-Min Timer</button>
+          <button type="button" onclick="resetPrepTimer()" class="btn-3d btn-slate px-4 py-2.5 text-sm">↺ Reset</button>
+          <span id="timer-status" class="text-sm font-semibold text-slate-600 dark:text-slate-300">Ready for prep!</span>
+        </div>
+
+        <label for="notes-t17" class="block font-bold text-sm text-packers-green dark:text-packers-gold mb-2">Prep Notes:</label>
+        <textarea id="notes-t17" rows="4" placeholder="Make quick bullet-point notes here..." class="w-full rounded-xl p-4 bg-white dark:bg-[#0f1c19] text-slate-900 dark:text-white shiny-blue"></textarea>
+      </div>
+    </section>
+
+    <!-- TASK 18: Part 3 Speaking Practice -->
+    <section id="section-18" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-green/20 dark:border-packers-gold/40 p-5 sm:p-8">
+        <span class="inline-block bg-packers-green text-packers-gold font-display font-bold text-xs uppercase px-3 py-1 rounded-full mb-3">Task 18 • Part 3 Discussion</span>
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-packers-green dark:text-packers-gold mb-2">
+          Speaking Part 3 Questions
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mb-4">
+          Ask and answer the Part 3 questions with a partner.
+        </p>
+        <ol class="list-decimal pl-6 space-y-2 mb-5 font-medium">
+          <li>Do you think that within the next 100 years we will be trying to build new cities on other planets?</li>
+          <li>What would happen if the government put limits on how many people were allowed to live in big cities?</li>
+          <li>Today, many young people move away from smaller towns to big cities. What effect does this have on these small towns?</li>
+        </ol>
+        <label for="notes-t18" class="block font-bold text-sm text-packers-green dark:text-packers-gold mb-2">Optional Notes:</label>
+        <textarea id="notes-t18" rows="4" placeholder="Jot down ideas, future time conditionals, or vocabulary..." class="w-full rounded-xl p-4 bg-white dark:bg-[#0f1c19] text-slate-900 dark:text-white shiny-blue"></textarea>
+
+        <div class="mt-6 p-4 rounded-xl bg-packers-gold/20 border-2 border-packers-gold flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <p class="font-display font-bold text-packers-green dark:text-packers-gold">Finished the unit?</p>
+            <p class="text-sm text-slate-700 dark:text-slate-200">Click Submit Worksheet to view your full score report, colorful charts, and 8 personalized recommendations!</p>
+          </div>
+          <button type="button" onclick="openResults()" class="btn-3d btn-gold px-6 py-3 text-base">🏆 Submit Worksheet</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: RESULTS & ANALYTICS DASHBOARD -->
+    <section id="section-results" class="worksheet-section">
+      <div class="bg-white dark:bg-[#162924] rounded-2xl shadow-xl border-2 border-packers-gold p-5 sm:p-8 print-card">
+        <div class="flex flex-wrap items-center justify-between gap-4 border-b-2 border-packers-gold/50 pb-4 mb-6">
+          <div>
+            <p class="text-xs font-extrabold uppercase tracking-wider text-packers-green dark:text-packers-gold">Mr. Rocha’s English Class • Official Report</p>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-packers-green dark:text-white">
+              IELTS 3 Unit 1 Speaking Results
+            </h2>
+            <p class="text-sm font-medium text-slate-600 dark:text-slate-300 mt-1">
+              Student: <strong id="res-name" class="text-slate-900 dark:text-packers-gold">Student</strong> &nbsp;|&nbsp;
+              Date: <strong id="res-date" class="text-slate-900 dark:text-packers-gold">—</strong>
+            </p>
+          </div>
+          <div class="no-print flex flex-wrap gap-2">
+            <button type="button" onclick="window.print()" class="btn-3d btn-green px-4 py-2.5 text-sm">🖨️ Print Results</button>
+            <button type="button" onclick="goToSection(0)" class="btn-3d btn-slate px-4 py-2.5 text-sm">← Back to Worksheet</button>
+          </div>
+        </div>
+
+        <!-- KPI Score Banner -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+          <div class="rounded-xl p-5 bg-gradient-to-br from-packers-green to-packers-greenLight text-white shadow-md text-center">
+            <p class="text-xs font-bold uppercase text-packers-gold">Overall Score</p>
+            <p id="res-score-fraction" class="font-display font-extrabold text-4xl mt-1">0 / 37</p>
+          </div>
+          <div class="rounded-xl p-5 bg-gradient-to-br from-amber-400 to-packers-gold text-packers-greenDark shadow-md text-center">
+            <p class="text-xs font-bold uppercase">Percentage</p>
+            <p id="res-score-percent" class="font-display font-extrabold text-4xl mt-1">0%</p>
+          </div>
+          <div class="rounded-xl p-5 bg-gradient-to-br from-sky-500 to-blue-700 text-white shadow-md text-center flex flex-col justify-center">
+            <p class="text-xs font-bold uppercase text-sky-100">Performance Badge</p>
+            <p id="res-badge" class="font-display font-extrabold text-xl mt-1">Getting Started</p>
+          </div>
+        </div>
+
+        <!-- Overall Feedback -->
+        <div id="res-feedback-box" class="mb-6 p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 border-l-4 border-emerald-500 text-sm sm:text-base font-medium"></div>
+
+        <!-- Colorful Charts -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+          <div class="bg-slate-50 dark:bg-[#0f1c19] p-4 rounded-xl border border-slate-200 dark:border-slate-700 print-card">
+            <h3 class="font-display font-bold text-center text-packers-green dark:text-packers-gold mb-3">📊 Score % by Graded Task</h3>
+            <div class="h-64 relative">
+              <canvas id="barChart"></canvas>
+            </div>
+          </div>
+          <div class="bg-slate-50 dark:bg-[#0f1c19] p-4 rounded-xl border border-slate-200 dark:border-slate-700 print-card">
+            <h3 class="font-display font-bold text-center text-packers-green dark:text-packers-gold mb-3">🍩 Overall Question Breakdown</h3>
+            <div class="h-64 relative flex items-center justify-center">
+              <canvas id="doughnutChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill Area Progress Bars -->
+        <div class="mb-8 bg-slate-50 dark:bg-[#0f1c19] p-5 rounded-xl border border-slate-200 dark:border-slate-700 print-card">
+          <h3 class="font-display font-bold text-lg text-packers-green dark:text-packers-gold mb-4">🎯 Skill Area Mastery</h3>
+          <div id="skill-bars" class="space-y-4"></div>
+        </div>
+
+        <!-- Task Breakdown Table -->
+        <div class="mb-8 overflow-x-auto">
+          <h3 class="font-display font-bold text-lg text-packers-green dark:text-packers-gold mb-3">📋 Detailed Activity Breakdown</h3>
+          <table class="w-full text-left border-collapse rounded-xl overflow-hidden text-sm">
+            <thead>
+              <tr class="bg-packers-green text-packers-gold">
+                <th class="p-3">Activity</th>
+                <th class="p-3">Topic</th>
+                <th class="p-3">Status</th>
+                <th class="p-3">Score</th>
+              </tr>
+            </thead>
+            <tbody id="res-table-body" class="divide-y divide-slate-200 dark:divide-slate-700 bg-white dark:bg-[#0f1c19]"></tbody>
+          </table>
+        </div>
+
+        <!-- 8 Specific Recommendations -->
+        <div class="bg-gradient-to-br from-packers-green/5 to-packers-gold/10 dark:from-packers-greenLight/40 dark:to-[#0f1c19] p-5 rounded-xl border-2 border-packers-gold/60 print-card">
+          <h3 class="font-display font-extrabold text-lg sm:text-xl text-packers-green dark:text-packers-gold mb-4">
+            🚀 8 Personalized Recommendations Based on Your Results
+          </h3>
+          <ol id="res-recommendations" class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREVIOUS / NEXT NAVIGATION FOOTER -->
+    <div id="nav-footer" class="section-nav-buttons mt-8 flex items-center justify-between gap-4">
+      <button id="prev-btn" type="button" onclick="prevSection()" class="btn-3d btn-slate px-5 sm:px-7 py-3 text-sm sm:text-base flex items-center gap-2">
+        <span>←</span><span>Previous</span>
+      </button>
+      <span id="step-indicator" class="text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-300">Introduction</span>
+      <button id="next-btn" type="button" onclick="nextSection()" class="btn-3d btn-green px-5 sm:px-7 py-3 text-sm sm:text-base flex items-center gap-2">
+        <span>Next</span><span>→</span>
+      </button>
+    </div>
+
+  </main>
+
+  <script>
+    // =========================================================================
+    // STATE & DATA DEFINITIONS
+    // =========================================================================
+    let currentSection = 0; // 0 = Intro, 1..18 = Tasks, 99 = Results
+    const TOTAL_SECTIONS = 19; // Intro + 18 tasks
+
+    // Auto-graded Task Results State
+    const taskState = {
+      t1: { checked: false, score: 0, max: 8 },
+      t3: { checked: false, score: 0, max: 4 },
+      t5: { checked: false, score: 0, max: 1 },
+      t7: { checked: false, score: 0, max: 5 },
+      t8: { checked: false, score: 0, max: 5 },
+      t9: { checked: false, score: 0, max: 9 },
+      t12: { checked: false, score: 0, max: 5 },
+    };
+
+    // Task 1 Data
+    const task1Data = [
+      { q: "1. How long does the full Speaking test last?", opts: { A: "8-10 minutes", B: "11-14 minutes", C: "17-20 minutes" }, key: "B" },
+      { q: "2. Which part of the test is a two-way discussion with the examiner about abstract issues and ideas?", opts: { A: "Part 1", B: "Part 2", C: "Part 3" }, key: "C" },
+      { q: "3. The assessment criteria Fluency and Coherence relates to:", opts: { A: "the range of vocabulary you use.", B: "grammatical structures and accuracy.", C: "the flow of your speech and how you connect your ideas." }, key: "C" },
+      { q: "4. Which part of the test is known as the 'Long Turn'?", opts: { A: "Part 1", B: "Part 2", C: "Part 3" }, key: "B" },
+      { q: "5. Which parts of the test are linked by topic/theme?", opts: { A: "Part 1 and Part 3", B: "Part 1 and Part 2", C: "Part 2 and Part 3" }, key: "C" },
+      { q: "6. In the assessment Criteria, what is indicated by GRA?", opts: { A: "Grammar Rules and Application", B: "Grammatical Rules and Accuracy", C: "Grammatical Range and Accuracy" }, key: "C" },
+      { q: "7. Describe the focus of the questions in Part 1.", opts: { A: "Simple general questions, familiar topics, personal focus", B: "More complex questions based on one topic only, personal focus", C: "More complex questions based on one topic only, impersonal focus" }, key: "A" },
+      { q: "8. How long do you get to prepare your answer in Speaking Part 2?", opts: { A: "1 minute", B: "30 seconds", C: "45 seconds" }, key: "A" }
+    ];
+
+    // Task 3 Data
+    const task3Items = [
+      "1. Do you live in a house or an apartment?",
+      "2. If you could choose any country to visit, where would you go?",
+      "3. What are the main issues affecting life in your town?",
+      "4. What do you like about the area where you live?",
+      "5. How might overpopulation affect city life in the future?",
+      "6. How often do you use public transport in your town/city?",
+      "7. Why is it important to look after places of natural beauty?",
+      "8. Do you often visit parks in your town/city?"
+    ];
+    const task3Key = [2, 3, 5, 7];
+
+    // Task 7 Data
+    const task7Key = { 1: "D", 2: "E", 3: "A", 4: "C", 5: "B" };
+
+    // Task 8 Data
+    const task8Questions = [
+      { id: "A", text: "A: If private cars were completely banned from the most overcrowded cities, what might happen?", key: "iii" },
+      { id: "B", text: "B: How was family life different before transport links connected most towns and cities?", key: "v" },
+      { id: "C", text: "C: Which is preferable, living on the top floor of a studio apartment block in a city, or in a beautiful house in the middle of the countryside?", key: "ii" },
+      { id: "D", text: "D: Why do people decide to move from the city to the countryside?", key: "iv" },
+      { id: "E", text: "E: How might overpopulation affect city life in the future?", key: "i" }
+    ];
+
+    // Task 9 Data
+    const task9Items = [
+      { text: "1. Uses stress and intonation appropriately, e.g NOT just NAtionally, but /Nternationally.", key: "P" },
+      { text: "2. Uses a good range of more advanced structures naturally, e.g .... if you were just visiting the city, it probably wouldn't bother you ...", key: "GRA" },
+      { text: "3. Speaks fluently with very rare hesitation or repetition.", key: "FC" },
+      { text: "4. Avoids making grammatical mistakes.", key: "GRA" },
+      { text: "5. Uses varied vocabulary that is relevant to the topics discussed.", key: "LR" },
+      { text: "6. Develops the topics fully and appropriately; supplies answers of an appropriate length.", key: "FC" },
+      { text: "7. Every answer can be understood very easily.", key: "P" },
+      { text: "8. Uses less common vocabulary, including collocation and idiomatic phrases, e.g. the bright lights of the big city.", key: "LR" },
+      { text: "9. Uses appropriate phrases to introduce and connect ideas, e.g. Generally speaking, though ... / Having said that ...", key: "FC" }
+    ];
+
+    // Task 12 Data
+    const task12Phrases = ["As long as", "As soon as", "By the time", "Providing that", "Unless"];
+    const task12Items = [
+      { id: "A", rest: "people are happy to use buses and bikes instead of their cars, life will continue as normal.", key: "As long as" },
+      { id: "B", rest: "I'm a grandparent, I think it will be even more different.", key: "By the time" },
+      { id: "C", rest: "I make enough money, I'll definitely be on a top floor myself one day.", key: "Providing that" },
+      { id: "D", rest: "you get older and have a family, you start thinking it's time to move.", key: "As soon as" },
+      { id: "E", rest: "this changes, we're going to need more and more homes for everyone.", key: "Unless" }
+    ];
+
+    // Task 14 Sentences
+    const task14Sentences = [
+      { label: "B", text: "By the time I'm a grandparent, I think it will be even more different." },
+      { label: "C", text: "Providing that I make enough money, I'll definitely be on a top floor myself one day." },
+      { label: "D", text: "As soon as you get older and have a family, you start thinking it's time to move." },
+      { label: "E", text: "Unless this changes, we're going to need more and more homes for everyone." }
+    ];
+
+    // Charts references
+    let barChartInstance = null;
+    let doughnutChartInstance = null;
+
+    // Timer state
+    let timerInterval = null;
+    let timerSeconds = 60;
+
+    // =========================================================================
+    // INITIALIZATION
+    // =========================================================================
+    document.addEventListener("DOMContentLoaded", () => {
+      // Set default date to today
+      const dateEl = document.getElementById("student-date");
+      if (dateEl && !dateEl.value) {
+        dateEl.value = new Date().toISOString().split("T")[0];
+      }
+
+      // Render dynamic tasks
+      renderTask1();
+      renderTask3();
+      renderTask7();
+      renderTask8();
+      renderTask9();
+      renderTask12();
+      renderTask14();
+
+      // Theme toggle setup
+      document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.documentElement;
+        const isDark = html.classList.toggle("dark");
+        document.getElementById("theme-icon").textContent = isDark ? "☀️" : "🌙";
+        document.getElementById("theme-text").textContent = isDark ? "Light Mode" : "Dark Mode";
+        if (currentSection === 99) renderCharts();
+      });
+
+      updateNavigationUI();
+    });
+
+    // =========================================================================
+    // RENDER FUNCTIONS
+    // =========================================================================
+    function renderTask1() {
+      const container = document.getElementById("task1-questions");
+      container.innerHTML = task1Data.map((item, idx) => `
+        <div id="t1-wrap-${idx}" class="p-4 rounded-xl bg-slate-50 dark:bg-[#0f1c19] border-2 border-slate-200 dark:border-slate-700 transition-colors">
+          <p class="font-bold text-sm sm:text-base mb-2.5">${item.q}</p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+            ${Object.entries(item.opts).map(([letter, text]) => `
+              <label class="flex items-center gap-2 p-2.5 rounded-lg bg-white dark:bg-[#162924] shiny-blue cursor-pointer text-sm">
+                <input type="radio" name="t1q${idx}" value="${letter}" class="w-4 h-4 accent-packers-green" />
+                <span><strong>${letter})</strong> ${text}</span>
+              </label>
+            `).join("")}
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderTask3() {
+      const container = document.getElementById("task3-options");
+      container.innerHTML = task3Items.map((text, idx) => {
+        const num = idx + 1;
+        return `
+          <label id="t3-wrap-${num}" class="flex items-center gap-3 p-3.5 rounded-xl bg-slate-50 dark:bg-[#0f1c19] shiny-blue cursor-pointer text-sm sm:text-base font-medium">
+            <input type="checkbox" name="t3q" value="${num}" class="w-5 h-5 accent-packers-green" />
+            <span>${text}</span>
+          </label>
+        `;
+      }).join("");
+    }
+
+    function renderTask7() {
+      const container = document.getElementById("task7-inputs");
+      container.innerHTML = [1, 2, 3, 4, 5].map(num => `
+        <div id="t7-wrap-${num}" class="p-3 rounded-xl bg-slate-50 dark:bg-[#0f1c19] border-2 border-slate-200 dark:border-slate-700 flex flex-col items-center gap-2">
+          <label class="font-display font-bold text-sm">Answer ${num}</label>
+          <select id="t7-ans-${num}" class="w-full rounded-lg px-3 py-2 font-bold bg-white dark:bg-[#162924] text-slate-900 dark:text-white shiny-blue">
+            <option value="">--</option>
+            <option value="A">A</option>
+            <option value="B">B</option>
+            <option value="C">C</option>
+            <option value="D">D</option>
+            <option value="E">E</option>
+          </select>
+        </div>
+      `).join("");
+    }
+
+    function renderTask8() {
+      const container = document.getElementById("task8-inputs");
+      container.innerHTML = task8Questions.map(q => `
+        <div id="t8-wrap-${q.id}" class="p-3.5 rounded-xl bg-slate-50 dark:bg-[#0f1c19] border-2 border-slate-200 dark:border-slate-700 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <span class="text-sm font-medium flex-1">${q.text}</span>
+          <select id="t8-ans-${q.id}" class="rounded-lg px-3 py-2 font-bold bg-white dark:bg-[#162924] text-slate-900 dark:text-white shiny-blue sm:w-52">
+            <option value="">Select function...</option>
+            <option value="i">i. Make a prediction</option>
+            <option value="ii">ii. Compare and contrast</option>
+            <option value="iii">iii. Consider a hypothetical situation</option>
+            <option value="iv">iv. Suggest cause and effect</option>
+            <option value="v">v. Analyse past and present</option>
+          </select>
+        </div>
+      `).join("");
+    }
+
+    function renderTask9() {
+      const container = document.getElementById("task9-inputs");
+      container.innerHTML = task9Items.map((item, idx) => `
+        <div id="t9-wrap-${idx}" class="p-3.5 rounded-xl bg-slate-50 dark:bg-[#0f1c19] border-2 border-slate-200 dark:border-slate-700 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <span class="text-sm font-medium flex-1">${item.text}</span>
+          <select id="t9-ans-${idx}" class="rounded-lg px-3 py-2 font-bold bg-white dark:bg-[#162924] text-slate-900 dark:text-white shiny-blue sm:w-36">
+            <option value="">Criteria...</option>
+            <option value="FC">FC</option>
+            <option value="LR">LR</option>
+            <option value="GRA">GRA</option>
+            <option value="P">P</option>
+          </select>
+        </div>
+      `).join("");
+    }
+
+    function renderTask12() {
+      const container = document.getElementById("task12-inputs");
+      container.innerHTML = task12Items.map(item => `
+        <div id="t12-wrap-${item.id}" class="p-3.5 rounded-xl bg-slate-50 dark:bg-[#0f1c19] border-2 border-slate-200 dark:border-slate-700 flex flex-wrap items-center gap-2 text-sm sm:text-base">
+          <strong class="text-packers-green dark:text-packers-gold">${item.id})</strong>
+          <select id="t12-ans-${item.id}" class="rounded-lg px-3 py-1.5 font-bold bg-white dark:bg-[#162924] text-slate-900 dark:text-white shiny-blue">
+            <option value="">Choose phrase...</option>
+            ${task12Phrases.map(p => `<option value="${p}">${p}</option>`).join("")}
+          </select>
+          <span>${item.rest}</span>
+        </div>
+      `).join("");
+    }
+
+    function renderTask14() {
+      const container = document.getElementById("task14-sentences");
+      container.innerHTML = task14Sentences.map(s => `
+        <div class="p-4 rounded-xl bg-slate-50 dark:bg-[#0f1c19] border border-slate-200 dark:border-slate-700">
+          <strong class="text-packers-green dark:text-packers-gold mr-2">${s.label}.</strong>
+          ${s.text.split(" ").map(w => `<span class="stress-word" onclick="this.classList.toggle('stressed')">${w}</span>`).join("")}
+        </div>
+      `).join("");
+    }
+
+    // =========================================================================
+    // CHECK & LOCK FUNCTIONS
+    // =========================================================================
+    function checkTask1() {
+      if (taskState.t1.checked) return;
+      let score = 0;
+      task1Data.forEach((item, idx) => {
+        const selected = document.querySelector(`input[name="t1q${idx}"]:checked`);
+        const wrap = document.getElementById(`t1-wrap-${idx}`);
+        if (selected && selected.value === item.key) {
+          score++;
+          wrap.classList.add("ans-correct");
+        } else {
+          wrap.classList.add("ans-incorrect");
+        }
+        document.querySelectorAll(`input[name="t1q${idx}"]`).forEach(el => el.disabled = true);
+      });
+      taskState.t1.checked = true;
+      taskState.t1.score = score;
+      document.getElementById("check-t1-btn").disabled = true;
+      document.getElementById("score-badge-t1").textContent = `Score: ${score} / 8`;
+      document.getElementById("score-badge-t1").className = "text-sm font-bold px-3 py-1 rounded-full bg-packers-gold text-packers-greenDark";
+      document.getElementById("feedback-t1").textContent = `Locked! You scored ${score} out of 8.`;
+    }
+
+    function checkTask3() {
+      if (taskState.t3.checked) return;
+      let score = 0;
+      for (let i = 1; i <= 8; i++) {
+        const cb = document.querySelector(`input[name="t3q"][value="${i}"]`);
+        const wrap = document.getElementById(`t3-wrap-${i}`);
+        const shouldBeChecked = task3Key.includes(i);
+        if (cb.checked && shouldBeChecked) {
+          score++;
+          wrap.classList.add("ans-correct");
+        } else if (cb.checked && !shouldBeChecked) {
+          wrap.classList.add("ans-incorrect");
+        } else if (!cb.checked && shouldBeChecked) {
+          wrap.classList.add("ans-incorrect");
+        }
+        cb.disabled = true;
+      }
+      taskState.t3.checked = true;
+      taskState.t3.score = score;
+      document.getElementById("check-t3-btn").disabled = true;
+      document.getElementById("score-badge-t3").textContent = `Score: ${score} / 4`;
+      document.getElementById("score-badge-t3").className = "text-sm font-bold px-3 py-1 rounded-full bg-packers-gold text-packers-greenDark";
+      document.getElementById("feedback-t3").textContent = `Locked! You found ${score} of the 4 non-Part 1 questions (2, 3, 5, 7).`;
+    }
+
+    function checkTask5() {
+      if (taskState.t5.checked) return;
+      const selected = document.querySelector(`input[name="task5"]:checked`);
+      const isCorrect = selected && selected.value === "A";
+      document.getElementById("card-wrap-A").classList.add("ans-correct");
+      if (selected && selected.value !== "A") {
+        document.getElementById(`card-wrap-${selected.value}`).classList.add("ans-incorrect");
+      }
+      document.querySelectorAll(`input[name="task5"]`).forEach(el => el.disabled = true);
+      taskState.t5.checked = true;
+      taskState.t5.score = isCorrect ? 1 : 0;
+      document.getElementById("check-t5-btn").disabled = true;
+      document.getElementById("score-badge-t5").textContent = `Score: ${taskState.t5.score} / 1`;
+      document.getElementById("score-badge-t5").className = "text-sm font-bold px-3 py-1 rounded-full bg-packers-gold text-packers-greenDark";
+      document.getElementById("feedback-t5").textContent = isCorrect ? "Correct! Task Card A is accurate." : "Locked! Task Card A is the accurate IELTS Part 2 card.";
+    }
+
+    function checkTask7() {
+      if (taskState.t7.checked) return;
+      let score = 0;
+      [1, 2, 3, 4, 5].forEach(num => {
+        const sel = document.getElementById(`t7-ans-${num}`);
+        const wrap = document.getElementById(`t7-wrap-${num}`);
+        if (sel.value === task7Key[num]) {
+          score++;
+          wrap.classList.add("ans-correct");
+        } else {
+          wrap.classList.add("ans-incorrect");
+        }
+        sel.disabled = true;
+      });
+      taskState.t7.checked = true;
+      taskState.t7.score = score;
+      document.getElementById("check-t7-btn").disabled = true;
+      document.getElementById("score-badge-t7").textContent = `Score: ${score} / 5`;
+      document.getElementById("score-badge-t7").className = "text-sm font-bold px-3 py-1 rounded-full bg-packers-gold text-packers-greenDark";
+      document.getElementById("feedback-t7").textContent = `Locked! You scored ${score} out of 5.`;
+    }
+
+    function checkTask8() {
+      if (taskState.t8.checked) return;
+      let score = 0;
+      task8Questions.forEach(q => {
+        const sel = document.getElementById(`t8-ans-${q.id}`);
+        const wrap = document.getElementById(`t8-wrap-${q.id}`);
+        if (sel.value === q.key) {
+          score++;
+          wrap.classList.add("ans-correct");
+        } else {
+          wrap.classList.add("ans-incorrect");
+        }
+        sel.disabled = true;
+      });
+      taskState.t8.checked = true;
+      taskState.t8.score = score;
+      document.getElementById("check-t8-btn").disabled = true;
+      document.getElementById("score-badge-t8").textContent = `Score: ${score} / 5`;
+      document.getElementById("score-badge-t8").className = "text-sm font-bold px-3 py-1 rounded-full bg-packers-gold text-packers-greenDark";
+      document.getElementById("feedback-t8").textContent = `Locked! You scored ${score} out of 5.`;
+    }
+
+    function checkTask9() {
+      if (taskState.t9.checked) return;
+      let score = 0;
+      task9Items.forEach((item, idx) => {
+        const sel = document.getElementById(`t9-ans-${idx}`);
+        const wrap = document.getElementById(`t9-wrap-${idx}`);
+        if (sel.value === item.key) {
+          score++;
+          wrap.classList.add("ans-correct");
+        } else {
+          wrap.classList.add("ans-incorrect");
+        }
+        sel.disabled = true;
+      });
+      taskState.t9.checked = true;
+      taskState.t9.score = score;
+      document.getElementById("check-t9-btn").disabled = true;
+      document.getElementById("score-badge-t9").textContent = `Score: ${score} / 9`;
+      document.getElementById("score-badge-t9").className = "text-sm font-bold px-3 py-1 rounded-full bg-packers-gold text-packers-greenDark";
+      document.getElementById("feedback-t9").textContent = `Locked! You scored ${score} out of 9.`;
+    }
+
+    function checkTask12() {
+      if (taskState.t12.checked) return;
+      let score = 0;
+      task12Items.forEach(item => {
+        const sel = document.getElementById(`t12-ans-${item.id}`);
+        const wrap = document.getElementById(`t12-wrap-${item.id}`);
+        if (sel.value === item.key) {
+          score++;
+          wrap.classList.add("ans-correct");
+        } else {
+          wrap.classList.add("ans-incorrect");
+        }
+        sel.disabled = true;
+      });
+      taskState.t12.checked = true;
+      taskState.t12.score = score;
+      document.getElementById("check-t12-btn").disabled = true;
+      document.getElementById("score-badge-t12").textContent = `Score: ${score} / 5`;
+      document.getElementById("score-badge-t12").className = "text-sm font-bold px-3 py-1 rounded-full bg-packers-gold text-packers-greenDark";
+      document.getElementById("feedback-t12").textContent = `Locked! You scored ${score} out of 5.`;
+    }
+
+    // =========================================================================
+    // NAVIGATION
+    // =========================================================================
+    function goToSection(index) {
+      document.querySelectorAll(".worksheet-section").forEach(sec => sec.classList.remove("active"));
+      currentSection = index;
+      const targetId = index === 99 ? "section-results" : `section-${index}`;
+      const el = document.getElementById(targetId);
+      if (el) el.classList.add("active");
+
+      updateNavigationUI();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function prevSection() {
+      if (currentSection === 99) goToSection(18);
+      else if (currentSection > 0) goToSection(currentSection - 1);
+    }
+
+    function nextSection() {
+      if (currentSection < 18) goToSection(currentSection + 1);
+      else openResults();
+    }
+
+    function updateNavigationUI() {
+      const navFooter = document.getElementById("nav-footer");
+      const progressBar = document.getElementById("progress-bar");
+      const progressLabel = document.getElementById("progress-label");
+      const quickJump = document.getElementById("quick-jump");
+
+      if (currentSection === 99) {
+        navFooter.style.display = "none";
+        progressBar.style.width = "100%";
+        progressLabel.textContent = "Results (100%)";
+        return;
+      }
+
+      navFooter.style.display = "flex";
+      const pct = Math.round((currentSection / (TOTAL_SECTIONS - 1)) * 100);
+      progressBar.style.width = `${Math.max(5, pct)}%`;
+      const name = currentSection === 0 ? "Intro" : `Task ${currentSection}`;
+      progressLabel.textContent = `${name} (${pct}%)`;
+      document.getElementById("step-indicator").textContent = currentSection === 0 ? "Introduction" : `Task ${currentSection} of 18`;
+      quickJump.value = currentSection;
+      document.getElementById("prev-btn").disabled = currentSection === 0;
+      document.getElementById("next-btn").innerHTML = currentSection === 18
+        ? `<span>View Results</span><span>🏆</span>`
+        : `<span>Next</span><span>→</span>`;
+    }
+
+    // =========================================================================
+    // TASK 17 TIMER
+    // =========================================================================
+    function startPrepTimer() {
+      clearInterval(timerInterval);
+      document.getElementById("timer-status").textContent = "Preparing notes...";
+      timerInterval = setInterval(() => {
+        timerSeconds--;
+        const m = String(Math.floor(timerSeconds / 60)).padStart(2, "0");
+        const s = String(timerSeconds % 60).padStart(2, "0");
+        document.getElementById("prep-timer").textContent = `${m}:${s}`;
+        if (timerSeconds <= 0) {
+          clearInterval(timerInterval);
+          document.getElementById("timer-status").textContent = "⏰ Time's up! Start speaking!";
+        }
+      }, 1000);
+    }
+
+    function resetPrepTimer() {
+      clearInterval(timerInterval);
+      timerSeconds = 60;
+      document.getElementById("prep-timer").textContent = "01:00";
+      document.getElementById("timer-status").textContent = "Ready for prep!";
+    }
+
+    // =========================================================================
+    // RESULTS & ANALYTICS DASHBOARD
+    // =========================================================================
+    function openResults() {
+      const name = document.getElementById("student-name").value.trim() || "Student";
+      const date = document.getElementById("student-date").value || new Date().toISOString().split("T")[0];
+      document.getElementById("res-name").textContent = name;
+      document.getElementById("res-date").textContent = date;
+
+      // Calculate totals
+      const totalMax = Object.values(taskState).reduce((sum, t) => sum + t.max, 0); // 37
+      const totalScore = Object.values(taskState).reduce((sum, t) => sum + t.score, 0);
+      const totalPct = Math.round((totalScore / totalMax) * 100);
+
+      document.getElementById("res-score-fraction").textContent = `${totalScore} / ${totalMax}`;
+      document.getElementById("res-score-percent").textContent = `${totalPct}%`;
+
+      // Badge & Feedback
+      let badge = "Developing";
+      let feedback = "";
+      if (totalPct >= 85) {
+        badge = "🏆 Championship MVP";
+        feedback = "Outstanding performance! You demonstrated strong mastery of the IELTS Speaking test structure, criteria, and future time conditionals. Keep polishing your fluency and pronunciation during partner drills.";
+      } else if (totalPct >= 65) {
+        badge = "⭐ Strong Contender";
+        feedback = "Great effort! You understand most core concepts of IELTS Speaking Part 1, 2, and 3. Focus on the weaker areas highlighted in your charts and recommendations below to reach Band 7+.";
+      } else if (totalPct > 0) {
+        badge = "📈 Rising Player";
+        feedback = "Good start! Review the auto-graded tasks you missed (and complete any unchecked activities) so you feel fully confident with all three parts of the IELTS Speaking test.";
+      } else {
+        badge = "🚀 Getting Started";
+        feedback = "You submitted the worksheet before checking any auto-graded tasks. You can go back at any time, complete the quizzes, click 'Check Answers', and re-submit to see your full analytics!";
+      }
+      document.getElementById("res-badge").textContent = badge;
+      document.getElementById("res-feedback-box").textContent = feedback;
+
+      // Table breakdown
+      const meta = [
+        { key: "t1", name: "Task 1", topic: "Speaking Test Quiz" },
+        { key: "t3", name: "Task 3", topic: "Part 1 Question Filter" },
+        { key: "t5", name: "Task 5", topic: "Part 2 Task Card Selection" },
+        { key: "t7", name: "Task 7", topic: "Part 3 Audio Matching" },
+        { key: "t8", name: "Task 8", topic: "Question Functions" },
+        { key: "t9", name: "Task 9", topic: "IELTS Marking Criteria" },
+        { key: "t12", name: "Task 12", topic: "Future Time Conditionals" },
+      ];
+      document.getElementById("res-table-body").innerHTML = meta.map(m => {
+        const s = taskState[m.key];
+        const status = s.checked ? `<span class="px-2 py-0.5 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-700 dark:text-emerald-300">Checked</span>` : `<span class="px-2 py-0.5 rounded-full text-xs font-bold bg-amber-500/20 text-amber-700 dark:text-amber-300">Not Checked</span>`;
+        return `
+          <tr>
+            <td class="p-3 font-bold">${m.name}</td>
+            <td class="p-3">${m.topic}</td>
+            <td class="p-3">${status}</td>
+            <td class="p-3 font-bold">${s.score} / ${s.max}</td>
+          </tr>
+        `;
+      }).join("");
+
+      // Skill area horizontal progress bars
+      const skills = [
+        { label: "Test Structure (Tasks 1 & 5)", pct: Math.round(((taskState.t1.score + taskState.t5.score) / 9) * 100), color: "bg-emerald-500" },
+        { label: "Part 1/2/3 Analysis (Tasks 3, 7 & 8)", pct: Math.round(((taskState.t3.score + taskState.t7.score + taskState.t8.score) / 14) * 100), color: "bg-sky-500" },
+        { label: "Assessment Criteria (Task 9)", pct: Math.round((taskState.t9.score / 9) * 100), color: "bg-purple-500" },
+        { label: "Future Time Conditionals (Task 12)", pct: Math.round((taskState.t12.score / 5) * 100), color: "bg-amber-500" },
+      ];
+      document.getElementById("skill-bars").innerHTML = skills.map(sk => `
+        <div>
+          <div class="flex justify-between text-xs sm:text-sm font-bold mb-1">
+            <span>${sk.label}</span>
+            <span>${sk.pct}%</span>
+          </div>
+          <div class="w-full h-4 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
+            <div class="${sk.color} h-full rounded-full transition-all duration-500" style="width: ${sk.pct}%;"></div>
+          </div>
+        </div>
+      `).join("");
+
+      // 8 Specific Recommendations based on user's actual scores
+      const recs = [
+        taskState.t1.score < 6
+          ? "Review the timing of all three IELTS Speaking parts (11–14 minutes total, 1-minute prep for Part 2)."
+          : "Maintain your strong knowledge of the IELTS Speaking format and timing under exam conditions.",
+        taskState.t3.score < 3
+          ? "Practise distinguishing personal, familiar Part 1 questions from abstract, hypothetical Part 3 questions."
+          : "Use your sharp awareness of Part 1 vs. Part 3 scope to give concise personal answers early in the test.",
+        taskState.t5.score === 0
+          ? "Double-check the exact layout of an official IELTS Part 2 Task Card (Task Card A includes 'You should say:' bullet prompts)."
+          : "Use the bullet prompts on Task Card A as a quick checklist during your 1-minute prep time.",
+        taskState.t7.score < 4
+          ? "Replay Audio 3 and listen for discourse markers ('For a number of reasons...', 'In the old days...') that signal each Part 3 topic."
+          : "Notice how the speaker in Audio 3 extends every Part 3 answer with reasons and concrete examples.",
+        taskState.t8.score < 4
+          ? "Study the 5 question functions (predicting, comparing, hypotheticals, cause/effect, past vs. present) to match your grammar to the prompt."
+          : "Continue aligning your grammatical tense with each Part 3 function (e.g., 'would' for hypotheticals).",
+        taskState.t9.score < 7
+          ? "Review the 4 official IELTS Speaking criteria: FC (flow/coherence), LR (vocabulary), GRA (grammar), and P (pronunciation/stress)."
+          : "Keep applying all four marking criteria evenly—aim to combine strong grammar with idiomatic vocabulary.",
+        taskState.t12.score < 4
+          ? "Drill future time conditionals: remember NOT to use 'will' directly after 'as soon as', 'by the time', 'unless', 'as long as', or 'providing that'."
+          : "Challenge yourself to include at least two future time conditionals ('Unless...', 'By the time...') in your next Part 3 practice.",
+        "Practise Tasks 16–18 aloud with a partner and use the Task 17 1-minute timer to build real test-day stamina and sentence stress."
+      ];
+      document.getElementById("res-recommendations").innerHTML = recs.map((r, i) => `
+        <li class="p-3 rounded-xl bg-white dark:bg-[#0f1c19] border border-slate-200 dark:border-slate-700 flex items-start gap-2.5 shadow-sm">
+          <span class="w-6 h-6 rounded-full bg-packers-green text-packers-gold font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">${i + 1}</span>
+          <span>${r}</span>
+        </li>
+      `).join("");
+
+      goToSection(99);
+      renderCharts();
+    }
+
+    function renderCharts() {
+      const isDark = document.documentElement.classList.contains("dark");
+      const textColor = isDark ? "#f1f5f9" : "#1e293b";
+      const gridColor = isDark ? "rgba(255,255,255,0.12)" : "rgba(0,0,0,0.08)";
+
+      const barLabels = ["Task 1", "Task 3", "Task 5", "Task 7", "Task 8", "Task 9", "Task 12"];
+      const barData = ["t1", "t3", "t5", "t7", "t8", "t9", "t12"].map(k => Math.round((taskState[k].score / taskState[k].max) * 100));
+
+      if (barChartInstance) barChartInstance.destroy();
+      barChartInstance = new Chart(document.getElementById("barChart"), {
+        type: "bar",
+        data: {
+          labels: barLabels,
+          datasets: [{
+            label: "Score %",
+            data: barData,
+            backgroundColor: ["#10b981", "#0ea5e9", "#f59e0b", "#8b5cf6", "#ec4899", "#f97316", "#22c55e"],
+            borderRadius: 8
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            y: { beginAtZero: true, max: 100, ticks: { color: textColor }, grid: { color: gridColor } },
+            x: { ticks: { color: textColor }, grid: { display: false } }
+          }
+        }
+      });
+
+      const correctTotal = Object.values(taskState).reduce((s, t) => s + t.score, 0);
+      const incorrectTotal = Object.values(taskState).reduce((s, t) => s + (t.checked ? (t.max - t.score) : 0), 0);
+      const unansweredTotal = Object.values(taskState).reduce((s, t) => s + (!t.checked ? t.max : 0), 0);
+
+      if (doughnutChartInstance) doughnutChartInstance.destroy();
+      doughnutChartInstance = new Chart(document.getElementById("doughnutChart"), {
+        type: "doughnut",
+        data: {
+          labels: ["Correct", "Incorrect", "Unanswered"],
+          datasets: [{
+            data: [correctTotal, incorrectTotal, unansweredTotal],
+            backgroundColor: ["#22c55e", "#ef4444", "#f59e0b"],
+            borderWidth: 2
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: "bottom", labels: { color: textColor, font: { weight: "bold" } } }
+          }
+        }
+      });
+    }
+  </script>
+</body>
+</html>
